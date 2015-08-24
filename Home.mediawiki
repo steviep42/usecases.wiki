@@ -6,12 +6,12 @@ Welcome to the Use cases wiki! The purpose of this page is simple - to capture p
 ! Purpose/Goal
 |-
 |DCC
-|10
-|7.00
-|-
 |Qin
-|4
-|3.00
+|Databases, Storage, and Compute
+|-
+|Mini DCC
+|Qin
+|Storage for sequencing data
 |-
 |Butter
 |1
